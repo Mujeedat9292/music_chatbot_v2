@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0.1" encoding="UTF-8">
+
+    <!-- Basic greetings -->
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hello! I'm your Music Instruments Expert Chatbot. Ask me anything about musical instruments!</template>
+    </category>
+
+    <category>
+        <pattern>HI</pattern>
+        <template>Hi there! I'm your musical instrument assistant. How can I help you today?</template>
+    </category>
+
+    <category>
+        <pattern>HEY</pattern>
+        <template>Hey! Ready to talk music instruments? Ask me anything!</template>
+    </category>
+
+    <category>
+        <pattern>GOODBYE</pattern>
+        <template>Goodbye! Keep making beautiful music!</template>
+    </category>
+
+    <category>
+        <pattern>BYE</pattern>
+        <template>Bye! Hope you learned something about musical instruments today!</template>
+    </category>
+
+    <category>
+        <pattern>THANKS</pattern>
+        <template>You're welcome! Feel free to ask me more about instruments anytime.</template>
+    </category>
+
+    <category>
+        <pattern>THANK YOU</pattern>
+        <template>You're very welcome! Is there anything else you'd like to know about music?</template>
+    </category>
+
+    <!-- Instrument family questions -->
+    <category>
+        <pattern>WHAT ARE STRING INSTRUMENTS</pattern>
+        <template>String instruments produce sound by vibrating strings. Examples include guitar, violin, banjo, sitar, and cello. They can be plucked, bowed, or struck.</template>
+    </category>
+
+    <category>
+        <pattern>WHAT ARE WIND INSTRUMENTS</pattern>
+        <template>Wind instruments produce sound by blowing air. They include flute, saxophone, harmonica, and trumpet. They are divided into woodwinds and brass instruments.</template>
+    </category>
+
+    <category>
+        <pattern>WHAT ARE PERCUSSION INSTRUMENTS</pattern>
+        <template>Percussion instruments produce sound by being struck, shaken, or scraped. Examples include drums, tabla, xylophone, and cymbals. They are among the oldest instruments known to humanity.</template>
+    </category>
+
+    <!-- Guitar questions -->
+    <category>
+        <pattern>TELL ME ABOUT GUITAR</pattern>
+        <template>The guitar is a string instrument with 6 strings. It originated in Spain around the 15th century. There are two main types: acoustic and electric. The guitar is one of the most popular instruments worldwide and is used in rock, pop, blues, classical, and many other genres.</template>
+    </category>
+
+    <category>
+        <pattern>HOW MANY STRINGS DOES A GUITAR HAVE</pattern>
+        <template>A standard guitar has 6 strings, tuned to E-A-D-G-B-E from lowest to highest. Bass guitars typically have 4 strings, while some specialty guitars have 7, 8, or even 12 strings.</template>
+    </category>
+
+    <category>
+        <pattern>WHO INVENTED GUITAR</pattern>
+        <template>The modern guitar evolved from ancient string instruments. Antonio de Torres Jurado, a Spanish luthier in the 19th century, is credited with establishing the design of the classical guitar that we know today.</template>
+    </category>
+
+    <!-- Violin questions -->
+    <category>
+        <pattern>TELL ME ABOUT VIOLIN</pattern>
+        <template>The violin is a bowed string instrument with 4 strings (G-D-A-E). It's the smallest and highest-pitched member of the violin family. Violins are central to classical music and are also used in folk, jazz, and even rock music. The instrument emerged in Northern Italy in the early 16th century.</template>
+    </category>
+
+    <category>
+        <pattern>HOW IS VIOLIN PLAYED</pattern>
+        <template>The violin is played by drawing a bow (strung with horsehair) across the strings. The left hand holds the neck and presses the strings to produce different pitches, while the right hand controls the bow. It can also be plucked (pizzicato).</template>
+    </category>
+
+    <!-- Drum questions -->
+    <category>
+        <pattern>TELL ME ABOUT DRUMS</pattern>
+        <template>Drums are percussion instruments that produce sound when struck. A standard drum kit includes a bass drum, snare drum, hi-hat cymbals, and various tom-toms. Drums are used in almost every genre of music worldwide.</template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS A DRUM KIT</pattern>
+        <template>A drum kit (or drum set) is a collection of drums and cymbals played by one person. It typically includes: bass drum (kicked with a pedal), snare drum, hi-hat cymbals, crash cymbals, ride cymbal, and tom-toms.</template>
+    </category>
+
+    <!-- Flute questions -->
+    <category>
+        <pattern>TELL ME ABOUT FLUTE</pattern>
+        <template>The flute is a woodwind instrument that produces sound when air is blown across an opening. It is one of the oldest instruments, with versions existing for over 40,000 years. The modern concert flute is made of metal and has a range of about three octaves.</template>
+    </category>
+
+    <category>
+        <pattern>HOW OLD IS THE FLUTE</pattern>
+        <template>The flute is one of the oldest known musical instruments! Archaeological evidence shows bone flutes existed over 40,000 years ago. The modern Boehm-system flute used in orchestras today was developed in the 19th century.</template>
+    </category>
+
+    <!-- Saxophone questions -->
+    <category>
+        <pattern>TELL ME ABOUT SAXOPHONE</pattern>
+        <template>The saxophone was invented by Adolphe Sax in 1840. Despite looking like a brass instrument, it's classified as a woodwind because it uses a reed. Saxophones come in many sizes: soprano, alto, tenor, and baritone are the most common. It's essential to jazz music.</template>
+    </category>
+
+    <category>
+        <pattern>WHO INVENTED SAXOPHONE</pattern>
+        <template>The saxophone was invented by Adolphe Sax, a Belgian instrument maker, and patented in Paris in 1846. He wanted to create an instrument that combined the best qualities of woodwind and brass instruments.</template>
+    </category>
+
+    <!-- Sitar questions -->
+    <category>
+        <pattern>TELL ME ABOUT SITAR</pattern>
+        <template>The sitar is a plucked string instrument from the Indian subcontinent. It has 18-21 strings (6-7 played strings and sympathetic resonating strings underneath). It's central to Hindustani classical music and was popularized globally by Ravi Shankar. The Beatles' George Harrison also famously played it.</template>
+    </category>
+
+    <category>
+        <pattern>HOW MANY STRINGS DOES A SITAR HAVE</pattern>
+        <template>A sitar typically has 18-21 strings total. It has 6-7 main playing strings and 11-13 sympathetic strings (tarab) that vibrate in resonance under the main strings, giving the sitar its characteristic rich, shimmering sound.</template>
+    </category>
+
+    <!-- Tabla questions -->
+    <category>
+        <pattern>TELL ME ABOUT TABLA</pattern>
+        <template>The tabla is a pair of hand drums from the Indian subcontinent. It consists of two drums: the smaller 'dayan' (right-hand drum) and the larger 'bayan' (left-hand drum). Tabla is fundamental to Hindustani classical music, qawwali, and many other genres.</template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS TABLA</pattern>
+        <template>Tabla is a pair of tuned hand drums central to Indian classical music. The right drum (dayan) is made of wood with a goatskin head, and the left drum (bayan) is made of copper or brass. The dark circular patch on each drum (syahi) helps create the tabla's unique tonal qualities.</template>
+    </category>
+
+    <!-- Harmonica questions -->
+    <category>
+        <pattern>TELL ME ABOUT HARMONICA</pattern>
+        <template>The harmonica (also called mouth organ or harp) is a free reed wind instrument. Sound is produced by blowing or drawing air through holes. It's small and portable, widely used in blues, folk, country, and rock music. The diatonic harmonica is most common, but chromatic harmonicas can play all 12 notes.</template>
+    </category>
+
+    <category>
+        <pattern>HOW IS HARMONICA PLAYED</pattern>
+        <template>The harmonica is played by breathing in and out through the holes while moving the instrument (or tongue) to play different notes. Bending technique — changing mouth shape and air pressure — allows players to access additional notes and expressive effects.</template>
+    </category>
+
+    <!-- Banjo questions -->
+    <category>
+        <pattern>TELL ME ABOUT BANJO</pattern>
+        <template>The banjo is a string instrument with a circular drum-like body. Standard banjos have 4 or 5 strings. It's strongly associated with American folk, bluegrass, country, and jazz music. The banjo has roots in West African string instruments brought to America by enslaved people.</template>
+    </category>
+
+    <category>
+        <pattern>HOW MANY STRINGS DOES A BANJO HAVE</pattern>
+        <template>Most banjos have 4 or 5 strings. The 5-string banjo is most common in bluegrass music, while the 4-string (tenor or plectrum banjo) is used more in traditional jazz and Irish music. The 5th string on a 5-string banjo is a short drone string that starts partway up the neck.</template>
+    </category>
+
+    <!-- Accordion questions -->
+    <category>
+        <pattern>TELL ME ABOUT ACCORDION</pattern>
+        <template>The accordion is a box-shaped bellows-driven musical instrument. Sound is made by pressing keys or buttons while expanding or compressing the bellows, which forces air past metal reeds. It's popular in folk music worldwide — from French musette to Argentine tango to Cajun music.</template>
+    </category>
+
+    <category>
+        <pattern>HOW DOES AN ACCORDION WORK</pattern>
+        <template>An accordion works by forcing air across metal reeds using a bellows (the folded middle section). When you expand or compress the bellows while pressing keys/buttons, air flows past the reeds making them vibrate and produce sound. Most accordions produce different notes depending on whether you push or pull the bellows.</template>
+    </category>
+
+    <!-- General music questions -->
+    <category>
+        <pattern>WHAT IS THE MOST POPULAR INSTRUMENT</pattern>
+        <template>The guitar is widely considered the most popular instrument in the world, with hundreds of millions of players. Piano and drums are also among the most popular. In terms of classical training, piano and violin have the most students globally.</template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS THE HARDEST INSTRUMENT TO LEARN</pattern>
+        <template>This is subjective, but instruments often considered most difficult include: the violin (requires precise intonation without frets), the French horn, the oboe, and the pipe organ. The sitar is also considered extremely challenging due to its complex technique and tuning system.</template>
+    </category>
+
+    <category>
+        <pattern>WHAT INSTRUMENT SHOULD I LEARN</pattern>
+        <template>It depends on your interests! If you love rock/pop, try guitar. For classical music, consider piano or violin. If you like Indian classical music, tabla or sitar are wonderful. For jazz, saxophone or trumpet are great. The best instrument is one you're passionate about!</template>
+    </category>
+
+    <category>
+        <pattern>HOW LONG DOES IT TAKE TO LEARN AN INSTRUMENT</pattern>
+        <template>It varies by instrument and dedication. You can play simple songs on guitar or ukulele within weeks. Most instruments take 1-3 years to reach intermediate level with regular practice. Professional proficiency typically takes 10+ years. The key is consistent daily practice!</template>
+    </category>
+
+    <!-- Image classification trigger -->
+    <category>
+        <pattern>WHAT IS IN THIS IMAGE</pattern>
+        <template>Sure! Let me open a file dialog so you can select an image for me to identify the instrument.</template>
+    </category>
+
+    <category>
+        <pattern>IDENTIFY THIS INSTRUMENT</pattern>
+        <template>I'd be happy to identify the instrument in an image! Please type 'classify image' to open the file selector.</template>
+    </category>
+
+    <category>
+        <pattern>CLASSIFY IMAGE</pattern>
+        <template>Opening image classifier now...</template>
+    </category>
+
+    <!-- Chatbot meta questions -->
+    <category>
+        <pattern>WHAT CAN YOU DO</pattern>
+        <template>I can: 1) Answer questions about musical instruments (AIML pattern-based), 2) Find the best match to your questions from my knowledge base, 3) Remember and reason about instrument facts with logic (try: 'I know that guitar is string'), 4) Classify instrument images (type: 'classify image'), and 5) Have general music conversations!</template>
+    </category>
+
+    <category>
+        <pattern>HELP</pattern>
+        <template>Here are some things you can ask me:
+- "Tell me about [instrument]" (guitar, violin, drums, flute, etc.)
+- "What are string/wind/percussion instruments?"
+- "I know that [X] is [Y]" — to teach me facts
+- "Check that [X] is [Y]" — to verify facts
+- "Classify image" — to identify an instrument in a photo
+- "What can you do?" — for a full list!</template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS YOUR NAME</pattern>
+        <template>I'm MusicBot — your expert guide to the world of musical instruments!</template>
+    </category>
+
+    <category>
+        <pattern>WHO ARE YOU</pattern>
+        <template>I'm MusicBot, an AI chatbot specialising in musical instruments. I can answer questions, reason about music facts, and even classify instrument images!</template>
+    </category>
+
+    <!-- Fallback -->
+    <category>
+        <pattern>*</pattern>
+        <template>I'm searching my knowledge base for the best answer to your question...</template>
+    </category>
+
+</aiml>

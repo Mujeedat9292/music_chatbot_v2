@@ -1,0 +1,19 @@
+Test Accuracy: 0.8646
+Test Loss: 0.4184
+
+              precision    recall  f1-score   support
+
+   accordion       0.97      0.95      0.96        37
+       banjo       0.79      0.87      0.83        39
+        drum       0.91      0.82      0.86        38
+       flute       0.76      0.80      0.78        35
+      guitar       0.87      0.89      0.88        37
+   harmonica       0.89      0.91      0.90        34
+   saxophone       0.91      0.91      0.91        33
+       sitar       0.77      0.73      0.75        37
+       tabla       0.86      0.89      0.87        35
+      violin       0.94      0.89      0.92        37
+
+    accuracy                           0.86       362
+   macro avg       0.87      0.87      0.87       362
+weighted avg       0.87      0.86      0.86       362

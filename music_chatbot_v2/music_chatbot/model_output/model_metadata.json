@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "accordion",
+    "banjo",
+    "drum",
+    "flute",
+    "guitar",
+    "harmonica",
+    "saxophone",
+    "sitar",
+    "tabla",
+    "violin"
+  ],
+  "img_size": 128,
+  "test_accuracy": 0.8646408915519714,
+  "test_loss": 0.4183695316314697,
+  "num_classes": 10
+}
